@@ -21,7 +21,7 @@ buildGoModule (finalAttrs: {
   };
 
   goSum = ../go/go.sum;
-  vendorHash = "sha256-5/F5WVwWPxxcSacPmJ83KUFXLAD34DbzImULiI2qZ6Y=";
+  vendorHash = "sha256-T57RJF1i/9zmG1s2W1MUz++1KSF6mVJARRctRYxPubQ=";
 
   ldflags = [
     "-s"
